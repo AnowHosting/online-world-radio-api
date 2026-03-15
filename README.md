@@ -1,14 +1,13 @@
-```markdown
 # 📻 Online World Radio API v1
 
 **Free Public API for Online Radio Stations Worldwide**
 
 Access thousands of radio stations with streaming URLs, countries, languages, and categories.
 
-![Radio API](https://img.shields.io/badge/API-REST%20JSON-green)
-![CORS](https://img.shields.io/badge/CORS-Enabled-blue)
-![License](https://img.shields.io/badge/License-MIT-yellow)
-![Auth](https://img.shields.io/badge/Auth-Not%20Required-brightgreen)
+[![Radio API](https://img.shields.io/badge/API-REST%20JSON-green)](https://onlineworldradio.com/api/v1)
+[![CORS](https://img.shields.io/badge/CORS-Enabled-blue)](https://onlineworldradio.com)
+[![License](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
+[![Auth](https://img.shields.io/badge/Auth-Not%20Required-brightgreen)](https://onlineworldradio.com/api/v1/ping)
 
 ---
 
